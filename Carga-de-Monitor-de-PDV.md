@@ -4,7 +4,7 @@
 
 ***
 
-## 1º Passo: Pegar o IP da máquina do Monitor de PDV
+## 1º Passo: Pegar os dados de acesso da máquina do Monitor de PDV
 
 * Vamos pegar o login e senha do usuário para acesso remoto pelo [teampass](http://192.168.6.17/index.php).
 
