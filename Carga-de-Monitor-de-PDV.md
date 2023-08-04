@@ -15,6 +15,7 @@
 
 Sempre estará discriminado qual é o servidor onde o Monitor é instalado como podem ver na imagem acima, agora clique em cima do servidor que você deseja acessar.
 
+
 * Será aberto as informações necessárias para abrir: IP da máquina, login e senha.
 
 ![image](https://github.com/JoaoVitor-IGETECH/IGETECH/assets/141438101/d5e5a17b-95b8-444e-ada7-6171755f426f)
