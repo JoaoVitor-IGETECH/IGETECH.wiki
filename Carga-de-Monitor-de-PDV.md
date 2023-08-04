@@ -1,5 +1,3 @@
-## Um dos constantes chamados ou solicitações é a carga PDV, então vamos mapear as possíveis soluções:
-
 ### Requerimentos
 
 1. Acesso ao Teampass
