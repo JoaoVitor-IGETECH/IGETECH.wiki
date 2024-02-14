@@ -15,4 +15,4 @@
 
 ![image](https://github.com/JoaoVitor-IGETECH/IGETECH/assets/141438101/50025849-8388-4e28-b03b-f10b9f365499)
 
-3. Após isso, faça uma verificação para ver se o bilhete em questão esta cadastrado em alguma das catracas, caso não estejam, basta adicioná-los e confirmar.
+3. Após isso, faça uma verificação para ver se o bilhete em questão esta cadastrado em alguma das catracas, caso não estejam, basta adicioná-los e confirmar. (OBS: Faça um levantamento por quais catracas esse bilhete será utilizado e adicione os bilhetes faltantes em todas).
